@@ -1,12 +1,12 @@
-import ContactForm from "./components/ContactForm";
-import "./App.css";
+import './App.css'
+import ContactForm from './components/ContactForm'
 
 function App() {
   return (
     <div className="app">
       <header className="header">
         <div className="container">
-          <h1>Your Company</h1>
+          <h1>Company name</h1>
           <p>Building innovative solutions for the future</p>
         </div>
       </header>
@@ -62,7 +62,7 @@ function App() {
         </div>
       </footer>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
